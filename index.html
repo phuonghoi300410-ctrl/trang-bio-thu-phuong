@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<base target="_blank">
+<title>Thu Phương — Link bio (bản xem trước)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Be Vietnam Pro", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background:
+      radial-gradient(ellipse 90% 55% at 50% -8%, rgba(212,175,55,.20), transparent 60%),
+      radial-gradient(ellipse 70% 45% at 85% 105%, rgba(56,189,248,.14), transparent 60%),
+      linear-gradient(180deg, #081631 0%, #0a2148 55%, #071228 100%);
+    color: #f4f7fd; min-height: 100vh;
+  }
+  .wrap { max-width: 460px; margin: 0 auto; padding: 26px 20px 44px; text-align: center; }
+  .preview-tag { display: inline-block; background: linear-gradient(135deg,#e8c766,#c9a227); color: #231a02; font-size: 10.5px; font-weight: 700; letter-spacing: .8px; padding: 4px 12px; border-radius: 999px; margin-bottom: 18px; box-shadow: 0 3px 10px rgba(201,162,39,.35); }
+
+  /* ===== TEXT OVERLAY: ảnh bìa + chữ đè lên trên ===== */
+  .cover {
+    position: relative; border-radius: 22px; overflow: hidden;
+    padding: 34px 22px 56px; margin-bottom: 0;
+    background:
+      radial-gradient(ellipse 80% 90% at 15% 0%, rgba(232,199,102,.38), transparent 55%),
+      radial-gradient(ellipse 70% 80% at 90% 100%, rgba(56,189,248,.30), transparent 55%),
+      linear-gradient(135deg, #123a75 0%, #0a2a5e 55%, #061a3d 100%);
+    box-shadow: 0 14px 34px rgba(2,10,28,.5), inset 0 1px 0 rgba(255,255,255,.22);
+    border: 1px solid rgba(232,199,102,.35);
+  }
+  .cover::after {
+    content: ""; position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(255,255,255,.13) 1px, transparent 1px);
+    background-size: 16px 16px; opacity: .35; pointer-events: none;
+  }
+  .cover .overlay-text { position: relative; z-index: 1; }
+  .cover h1 { font-family: "Playfair Display", serif; font-size: 32px; font-weight: 700; letter-spacing: .4px; text-shadow: 0 2px 14px rgba(0,0,0,.45); }
+  .cover .gold-line { width: 64px; height: 2px; margin: 9px auto 9px; background: linear-gradient(90deg, transparent, #e8c766, transparent); border-radius: 2px; }
+  .cover .intro { font-size: 14.5px; color: #e6f0ff; line-height: 1.55; text-shadow: 0 1px 8px rgba(0,0,0,.4); }
+
+  .avatar-ring { position: relative; z-index: 2; width: 108px; height: 108px; border-radius: 50%; margin: -52px auto 8px; padding: 3px; background: conic-gradient(from 210deg, #e8c766, #fff7dd, #c9a227, #f5e3a0, #e8c766); box-shadow: 0 10px 28px rgba(0,0,0,.5); }
+  .avatar { width: 100%; height: 100%; border-radius: 50%; background: radial-gradient(circle at 32% 28%, #bfe9ff, #2f7fc4 70%); display: flex; align-items: center; justify-content: center; font-family: "Playfair Display", serif; font-size: 38px; font-weight: 700; color: #08294d; border: 2px solid rgba(255,255,255,.85); }
+  .avatar-note { font-size: 11px; color: #93b4de; margin-bottom: 20px; }
+
+  /* ===== NÚT BẤM ===== */
+  .btn {
+    display: flex; align-items: center; gap: 13px; width: 100%;
+    padding: 15px 17px; margin-bottom: 12px; border-radius: 16px;
+    background: linear-gradient(180deg, rgba(255,255,255,.98), rgba(238,244,253,.96));
+    color: #0a2a5e; text-decoration: none; text-align: left;
+    box-shadow: 0 6px 18px rgba(2,10,28,.38), inset 0 1px 0 #fff;
+    border: 1px solid rgba(255,255,255,.6);
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(2,10,28,.45), inset 0 1px 0 #fff; }
+  .btn .ic { flex: 0 0 42px; width: 42px; height: 42px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: linear-gradient(145deg,#123a75,#0a2a5e); color: #e8c766; }
+  .btn .ic svg { width: 21px; height: 21px; }
+  .btn .tx { flex: 1; }
+  .btn .t { display: block; font-size: 15.5px; font-weight: 600; line-height: 1.3; }
+  .btn .s { display: block; font-size: 12px; font-weight: 400; color: #5a7396; margin-top: 2px; line-height: 1.4; }
+  .btn .chev { flex: 0 0 auto; color: #b08a1e; font-size: 18px; font-weight: 700; }
+  .btn.main { background: linear-gradient(135deg, #0bbf63, #059669); color: #fff; border-color: rgba(255,255,255,.25); }
+  .btn.main .ic { background: rgba(255,255,255,.18); color: #fff; }
+  .btn.main .s { color: #d7ffe9; }
+  .btn.main .chev { color: #fff; }
+
+  .group-title { display: flex; align-items: center; gap: 10px; font-size: 11.5px; font-weight: 700; letter-spacing: 1.6px; color: #e8c766; margin: 26px 2px 12px; text-transform: uppercase; }
+  .group-title::before, .group-title::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, rgba(232,199,102,.45), transparent); }
+
+  /* ===== DẠNG CUỘN NGANG: thẻ trượt ngang ===== */
+  .scroll-hint { font-size: 11px; color: #93b4de; margin: -6px 0 8px; }
+  .scroll-row {
+    display: flex; gap: 12px; overflow-x: auto; padding: 4px 2px 14px;
+    scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .scroll-row::-webkit-scrollbar { display: none; }
+  .card {
+    flex: 0 0 148px; scroll-snap-align: start; text-decoration: none; text-align: left;
+    border-radius: 16px; padding: 16px 14px 14px; color: #0a2a5e;
+    background: linear-gradient(180deg, rgba(255,255,255,.98), rgba(238,244,253,.96));
+    box-shadow: 0 6px 18px rgba(2,10,28,.38); border: 1px solid rgba(255,255,255,.6);
+  }
+  .card .ic { width: 40px; height: 40px; border-radius: 11px; display: flex; align-items: center; justify-content: center; background: linear-gradient(145deg,#123a75,#0a2a5e); color: #e8c766; margin-bottom: 10px; }
+  .card .ic svg { width: 20px; height: 20px; }
+  .card .t { display: block; font-size: 14px; font-weight: 700; line-height: 1.3; }
+  .card .s { display: block; font-size: 11.5px; color: #5a7396; margin-top: 3px; line-height: 1.4; }
+
+  .ai-note { font-size: 11px; color: #7e9cc6; margin-top: 32px; line-height: 1.6; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="preview-tag">BẢN XEM TRƯỚC — CHƯA LÊN MẠNG</span>
+
+  <!-- TEXT OVERLAY: chữ đè lên ảnh bìa -->
+  <div class="cover">
+    <div class="overlay-text">
+      <h1>Thu Phương</h1>
+      <div class="gold-line"></div>
+      <p class="intro">Học qua app — Làm video bằng AI</p>
+    </div>
+  </div>
+  <div class="avatar-ring"><div class="avatar">TP</div></div>
+  <div class="avatar-note">(ảnh Nara sẽ thay vào đây)</div>
+
+  <a class="btn main" href="#">
+    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span>
+    <span class="tx"><span class="t">Nhắn Zalo tư vấn cho con</span><span class="s">Chờ chị chốt: link Zalo hay mã QR</span></span>
+    <span class="chev">›</span>
+  </a>
+
+  <!-- DẠNG CUỘN NGANG -->
+  <div class="group-title">App học miễn phí lớp 6–9</div>
+  <p class="scroll-hint">Vuốt ngang để xem thêm →</p>
+  <div class="scroll-row">
+    <a class="card" href="https://san-hoc-tap.vercel.app/">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></span>
+      <span class="t">Sàn học tập</span><span class="s">Tất cả app học trong một chỗ</span>
+    </a>
+    <a class="card" href="https://app-toan-5-9.pages.dev/">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="9" x2="20" y2="9"/><line x1="4" y1="15" x2="20" y2="15"/><line x1="10" y1="3" x2="8" y2="21"/><line x1="16" y1="3" x2="14" y2="21"/></svg></span>
+      <span class="t">App Toán 5–9</span><span class="s">Trắc nghiệm theo bài SGK</span>
+    </a>
+    <a class="card" href="https://khoa-hoc-tu-nhien-6-9.pages.dev/">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3v6L4.5 19a2 2 0 0 0 1.8 3h11.4a2 2 0 0 0 1.8-3L14 9V3"/><line x1="7" y1="15" x2="17" y2="15"/></svg></span>
+      <span class="t">App KHTN 6–9</span><span class="s">Có thí nghiệm ảo 3D</span>
+    </a>
+    <a class="card" href="https://app-lich-su-dia-ly.vercel.app/">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></span>
+      <span class="t">App Sử Địa 5–9</span><span class="s">Lịch sử – Địa lý theo bài</span>
+    </a>
+    <a class="card" href="https://app-tieng-anh-global-success-6-9.vercel.app/">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+      <span class="t">Tiếng Anh 6–9</span><span class="s">Global Success</span>
+    </a>
+    <a class="card" href="https://app-trac-nghiem-3-mon.vercel.app/">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+      <span class="t">Trắc nghiệm 3 môn</span><span class="s">Toán + Sử Địa + KHTN, 1 cổng vào</span>
+    </a>
+    <a class="card" href="https://app-toan-lop-5.vercel.app/">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="9" x2="20" y2="9"/><line x1="4" y1="15" x2="20" y2="15"/><line x1="10" y1="3" x2="8" y2="21"/><line x1="16" y1="3" x2="14" y2="21"/></svg></span>
+      <span class="t">Toán Lớp 5</span><span class="s">75 bài + chuyên đề</span>
+    </a>
+    <a class="card" href="https://app-van-lop-5.vercel.app/">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+      <span class="t">Văn Lớp 5</span><span class="s">Tiếng Việt 5 + tập làm văn</span>
+    </a>
+    <a class="card" href="https://everybody-up-5-3rd-edition-file.vercel.app/">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+      <span class="t">Everybody Up 5</span><span class="s">Tiếng Anh lớp 5, 8 unit</span>
+    </a>
+    <a class="card" href="https://tip-nuoi-day-con-moi-ngay.vercel.app/">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span>
+      <span class="t">Tip Nuôi Dạy Con</span><span class="s">Mỗi ngày 1 tip hay</span>
+    </a>
+  </div>
+
+  <div class="group-title">Khóa học cho con</div>
+
+  <a class="btn" href="https://www.daisugiaoduc.vn/danhgianangluchsa2026?utm_source=15994">
+    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-3.5"/><line x1="22" y1="10" x2="22" y2="16"/></svg></span>
+    <span class="tx"><span class="t">Khóa luyện thi HSA — ĐGNL ĐHQGHN</span><span class="s">Luyện thi đánh giá năng lực vào đại học</span></span>
+    <span class="chev">›</span>
+  </a>
+
+  <a class="btn" href="https://www.daisugiaoduc.vn/pattsa2026?utm_source=15994">
+    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-3.5"/><line x1="22" y1="10" x2="22" y2="16"/></svg></span>
+    <span class="tx"><span class="t">Khóa luyện thi TSA — ĐGTD ĐHBKHN</span><span class="s">Luyện thi đánh giá tư duy Bách Khoa Hà Nội</span></span>
+    <span class="chev">›</span>
+  </a>
+
+  <a class="btn" href="https://test.icanconnect.vn/easyielts-4skills/?utm_source=ADC_15994">
+    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+    <span class="tx"><span class="t">Khóa IELTS nhóm</span><span class="s">Test trình độ IELTS 4 kỹ năng miễn phí</span></span>
+    <span class="chev">›</span>
+  </a>
+
+  <a class="btn" href="https://www.daisugiaoduc.vn/funixvocational?utm_campaign=vocational_ts&utm_source=15994">
+    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15z"/></svg></span>
+    <span class="tx"><span class="t">Khóa AI FUNiX</span><span class="s">Ứng dụng AI nâng cao hiệu suất công việc, học tập</span></span>
+    <span class="chev">›</span>
+  </a>
+
+  <a class="btn" href="https://ebook-hoc-ai-an-toan.thuphuongai.com/">
+    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+    <span class="tx"><span class="t">Ebook: Cha mẹ dạy con dùng AI an toàn</span><span class="s">Giúp cha mẹ đồng hành cùng con dùng AI đúng cách</span></span>
+    <span class="chev">›</span>
+  </a>
+
+  <div class="group-title">Cho người làm kinh doanh, làm AI</div>
+
+  <a class="btn" href="https://he-sinh-thai-ai-cua-phuong.vercel.app/">
+    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg></span>
+    <span class="tx"><span class="t">Hệ sinh thái AI của Phương</span><span class="s">33 skill AI: ảnh, video, bán hàng</span></span>
+    <span class="chev">›</span>
+  </a>
+
+  <a class="btn" href="https://tro-ly-remake-kich-ban.pages.dev/">
+    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></span>
+    <span class="tx"><span class="t">Trợ lý Remake kịch bản — 199.000đ</span><span class="s">Viết lại kịch bản video theo mẫu hay</span></span>
+    <span class="chev">›</span>
+  </a>
+
+  <a class="btn" href="https://tiet-kiem-token.thuphuongai.com/">
+    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+    <span class="tx"><span class="t">Skill Tiết kiệm token — 49.000đ</span><span class="s">Dùng Claude đỡ tốn token, đo 30 ngày vừa qua</span></span>
+    <span class="chev">›</span>
+  </a>
+
+  <a class="btn" href="https://ql-banhang.thuphuongai.com/">
+    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.7-5h14.6L21 9"/><path d="M3 9h18v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9z"/><path d="M9 21v-6h6v6"/></svg></span>
+    <span class="tx"><span class="t">App SKY quản lý bán hàng — 299.000đ</span><span class="s">Tặng landing page bán hàng cho mỗi shop</span></span>
+    <span class="chev">›</span>
+  </a>
+
+  <p class="ai-note">Trang này có nội dung được hỗ trợ bởi AI.</p>
+</div>
+</body>
+</html>
