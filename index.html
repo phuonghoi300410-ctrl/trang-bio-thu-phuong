@@ -399,7 +399,7 @@
   }
   var q=new URLSearchParams(location.search).get('theme');
   var saved=null; try{saved=localStorage.getItem('bio-theme');}catch(e){}
-  applyTheme(q||saved||'vang');
+  applyTheme(q||saved||'pha-le');
   document.querySelector('.theme-switch').addEventListener('click',function(e){
     var b=e.target.closest('button'); if(b)applyTheme(b.getAttribute('data-theme'));
   });
