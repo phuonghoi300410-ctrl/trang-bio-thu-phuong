@@ -283,6 +283,24 @@
   html[data-theme="hong-kem"] .theme-switch { background:linear-gradient(160deg, rgba(255,255,255,.95), rgba(255,240,245,.93));
     border-color:rgba(226,150,178,.65); box-shadow:0 14px 32px rgba(198,110,145,.30); }
   html[data-theme="hong-kem"] .theme-switch .lbl { color:#b04a72; }
+  .coop-btn { display:inline-block; margin-top:16px; padding:11px 26px; border-radius:999px; text-decoration:none;
+    font-size:13.5px; font-weight:750; letter-spacing:.4px; color:#2a1c05;
+    background:linear-gradient(120deg,#f0c878,#ffe9b0 45%,#e8b64c); border:1px solid rgba(255,240,200,.8);
+    box-shadow:0 12px 26px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.8); transition:transform .15s ease; }
+  .coop-btn:hover { transform:translateY(-2px); }
+  html[data-theme="hong-kem"] .coop-btn { color:#7c2d4e;
+    background:linear-gradient(120deg,#f2a7c3,#ffd9e6 45%,#e58bab); border-color:rgba(255,255,255,.9);
+    box-shadow:0 12px 26px rgba(198,110,145,.35), inset 0 1px 0 rgba(255,255,255,.9); }
+  .proj-row { display:flex; gap:12px; overflow-x:auto; padding:4px 2px 14px; scroll-snap-type:x mandatory;
+    -webkit-overflow-scrolling:touch; scrollbar-width:none; }
+  .proj-row::-webkit-scrollbar { display:none; }
+  .proj { flex:0 0 76%; max-width:320px; scroll-snap-align:start; text-align:left; text-decoration:none;
+    border-radius:24px; padding:16px; display:block; }
+  .proj img { width:52px; height:52px; border-radius:16px; object-fit:cover; display:block; margin-bottom:10px; }
+  .proj .pt { font-size:15.5px; font-weight:750; line-height:1.35; }
+  .proj .pd { font-size:12.5px; line-height:1.6; margin-top:5px; }
+  .coop-list { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .coop-item { border-radius:18px; padding:14px 12px; font-size:13px; font-weight:700; line-height:1.5; }
   .social-row { display:flex; gap:12px; justify-content:center; margin-top:16px; }
   .social-row a { width:40px; height:40px; border-radius:50%; display:flex; align-items:center; justify-content:center;
     background:rgba(255,255,255,.14); border:1px solid rgba(232,199,102,.45); color:#f5e3a0; transition:transform .15s ease; }
@@ -311,12 +329,13 @@
     <div class="overlay-text">
       <h1>Thu Phương</h1>
       <svg class="flourish" viewBox="0 0 210 24" fill="none" stroke="#e8c766" stroke-width="1.6" stroke-linecap="round"><path d="M6 12 C34 4 52 20 78 12 C88 9 94 12 97 12"/><path d="M204 12 C176 4 158 20 132 12 C122 9 116 12 113 12"/><path d="M105 3 l3.2 6.8 L115 13 l-6.8 3.2 L105 23 l-3.2-6.8 L95 13 l6.8-3.2 Z" fill="#f5e3a0" stroke="none"/><circle cx="86" cy="12" r="2" fill="#e8c766" stroke="none"/><circle cx="124" cy="12" r="2" fill="#e8c766" stroke="none"/></svg>
-      <p class="intro">Học qua app — Làm video bằng AI</p>
+      <p class="intro">Đồng hành cùng phụ huynh chọn lộ trình học cho con<br>Chia sẻ cách dùng AI trong công việc</p>
       <div class="social-row">
         <a href="https://www.facebook.com/profile.php?id=61594823879439" aria-label="Facebook Phương AI"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2.1-.1-2.1 0-3.6 1.3-3.6 3.7V11H8.3v3h2.4v7h2.8z"/></svg></a>
         <a href="https://www.pinterest.com/roseglowhairbeauty/" aria-label="Pinterest Rose Glow"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3a9 9 0 0 0-3.3 17.4c-.1-.8-.2-2 .1-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.9 0-2.5-1.8-4.3-4.4-4.3a4.6 4.6 0 0 0-4.8 4.6c0 .9.4 1.9.8 2.4.1.1.1.2.1.3l-.3 1.2c0 .2-.2.3-.4.2-1.2-.6-2-2.3-2-3.8 0-3.1 2.2-5.9 6.5-5.9 3.4 0 6 2.4 6 5.7 0 3.4-2.1 6.1-5.1 6.1-1 0-1.9-.5-2.3-1.1l-.6 2.4c-.2.9-.8 2-1.2 2.6A9 9 0 1 0 12 3z"/></svg></a>
         <a href="https://zalo.me/0904733378" aria-label="Zalo Thu Phương"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
       </div>
+      <a class="coop-btn" href="https://zalo.me/0904733378">Hợp tác review · đào tạo AI</a>
     </div>
   </div>
   <div class="avatar-ring"><div class="avatar"><img src="avatar-rose.jpg?v=2" alt="Rose KOL — Thu Phương AI"></div></div>
@@ -335,6 +354,31 @@
   </a>
 
   <!-- DẠNG CUỘN NGANG -->
+  <div class="group-title">Dự án tiêu biểu</div>
+  <p class="scroll-hint">Vuốt ngang để xem thêm →</p>
+  <div class="proj-row">
+    <a class="proj card" href="https://hoc.thuphuongai.com/">
+      <img src="thumbs/blog.jpg" alt="Sàn app giáo dục">
+      <span class="pt">Sàn app giáo dục lớp 5–9</span>
+      <span class="pd s">23 app học theo sách giáo khoa, luyện trắc nghiệm và thí nghiệm 3D có âm thanh cho học sinh.</span>
+    </a>
+    <a class="proj card" href="https://he-sinh-thai-ai-cua-phuong.vercel.app/">
+      <img src="thumbs/san-skill.jpg" alt="Sàn skill AI">
+      <span class="pt">Sàn skill AI làm ảnh, video</span>
+      <span class="pd s">33 skill đóng gói sẵn: tạo ảnh, dựng video và trang bán hàng bằng câu lệnh AI.</span>
+    </a>
+    <a class="proj card" href="https://troly.thuphuongai.com/">
+      <img src="thumbs/tro-ly.jpg" alt="Khóa trợ lý AI">
+      <span class="pt">Khóa học Một mình điều hành cả đội AI</span>
+      <span class="pd s">17 bài thực hành xây trợ lý AI cá nhân, học cùng đội, làm ngay việc thật.</span>
+    </a>
+    <a class="proj card" href="https://tienichvanphong.thuphuongai.com/">
+      <img src="thumbs/tien-ich.jpg" alt="Tiện Ích Văn Phòng">
+      <span class="pt">Tiện Ích Văn Phòng</span>
+      <span class="pd s">25 công cụ văn phòng chạy ngay trên trình duyệt, không cần cài đặt.</span>
+    </a>
+  </div>
+
   <div class="group-title">App học miễn phí lớp 6–9</div>
   <p class="scroll-hint">Vuốt ngang để xem thêm →</p>
   <div class="scroll-row">
@@ -423,6 +467,19 @@
   <a class="btn" href="https://akool.com/?via=863773" target="_blank" rel="sponsored nofollow noopener">
     <span class="ic thumb-ic"><img src="thumbs/akool.jpg" alt="AKOOL"></span>
     <span class="tx"><span class="t">AKOOL — người thật AI nói chuyện</span><span class="s">Tạo video bán hàng, dịch video giữ khẩu hình, không cần quay</span></span>
+    <span class="chev">›</span>
+  </a>
+
+  <div class="group-title">Hợp tác với Thu Phương AI</div>
+  <div class="coop-list">
+    <div class="coop-item card">Review công cụ AI bằng video thật</div>
+    <div class="coop-item card">Đào tạo trợ lý AI cho văn phòng, kế toán</div>
+    <div class="coop-item card">App giáo dục cho học sinh lớp 5–9</div>
+    <div class="coop-item card">Skill dựng video, làm ảnh bán hàng</div>
+  </div>
+  <a class="btn" href="https://zalo.me/0904733378" style="margin-top:14px">
+    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span>
+    <span class="tx"><span class="t">Nhắn Zalo hợp tác</span><span class="s">Nhãn hàng, đối tác đào tạo nhắn em tại đây</span></span>
     <span class="chev">›</span>
   </a>
 
