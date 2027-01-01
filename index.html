@@ -35,7 +35,7 @@
   .wrap { position:relative; z-index:1; max-width:470px; margin:0 auto; padding:36px 20px 52px; text-align:center; perspective:1100px; }
   .preview-tag { display:none; }
   .cover {
-    position:relative; border-radius:30px; overflow:hidden; padding:44px 24px 66px;
+    position:relative; border-radius:30px; overflow:hidden; padding:44px 24px 98px;
     background:
       radial-gradient(ellipse 85% 90% at 16% 0%, rgba(232,199,102,.30), transparent 55%),
       radial-gradient(ellipse 75% 85% at 94% 100%, rgba(160,180,205,.20), transparent 55%),
@@ -60,7 +60,7 @@
   .cover .gold-line { width:96px; height:2px; margin:13px auto; border-radius:2px;
     background: linear-gradient(90deg,transparent,#d4af37,#fff6d8,#c7d6e8,#d4af37,transparent); }
   .cover .intro { font-size:15px; color:#e9dfc4; line-height:1.62; font-weight:500; }
-  .avatar-ring { position:relative; z-index:2; width:118px; height:118px; border-radius:50%; margin:-57px auto 12px; padding:4px;
+  .avatar-ring { position:relative; z-index:2; width:172px; height:172px; border-radius:50%; margin:-86px auto 14px; padding:4px;
     background: conic-gradient(from 210deg,#a87f1c,#fff3c4,#c7d6e8,#e8c766,#ffffff,#a87f1c);
     box-shadow: 0 20px 44px rgba(0,0,0,.62), 0 0 0 6px rgba(16,16,22,.72), 0 0 46px rgba(232,199,102,.42);
     animation: floaty 5.5s ease-in-out infinite; transform-style:preserve-3d; }
@@ -283,6 +283,15 @@
   html[data-theme="hong-kem"] .theme-switch { background:linear-gradient(160deg, rgba(255,255,255,.95), rgba(255,240,245,.93));
     border-color:rgba(226,150,178,.65); box-shadow:0 14px 32px rgba(198,110,145,.30); }
   html[data-theme="hong-kem"] .theme-switch .lbl { color:#b04a72; }
+  .social-row { display:flex; gap:12px; justify-content:center; margin-top:16px; }
+  .social-row a { width:40px; height:40px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+    background:rgba(255,255,255,.14); border:1px solid rgba(232,199,102,.45); color:#f5e3a0; transition:transform .15s ease; }
+  .social-row a:hover { transform:translateY(-2px) scale(1.08); }
+  .social-row svg { width:19px; height:19px; }
+  html[data-theme="hong-kem"] .social-row a { background:rgba(255,255,255,.9); border-color:rgba(226,150,178,.65); color:#b04a72;
+    box-shadow:0 8px 18px rgba(198,110,145,.25); }
+  .btn .ic.thumb-ic { overflow:hidden; padding:0; background:none; }
+  .btn .ic.thumb-ic img { width:100%; height:100%; object-fit:cover; display:block; }
   .theme-switch .d-kem { background:radial-gradient(circle at 32% 30%, #ffffff, #f7c5d8 55%, #e58bab 130%); }
   @media (prefers-reduced-motion: reduce) { * { animation:none !important; transition:none !important; } }
 </style>
@@ -303,6 +312,11 @@
       <h1>Thu Phương</h1>
       <svg class="flourish" viewBox="0 0 210 24" fill="none" stroke="#e8c766" stroke-width="1.6" stroke-linecap="round"><path d="M6 12 C34 4 52 20 78 12 C88 9 94 12 97 12"/><path d="M204 12 C176 4 158 20 132 12 C122 9 116 12 113 12"/><path d="M105 3 l3.2 6.8 L115 13 l-6.8 3.2 L105 23 l-3.2-6.8 L95 13 l6.8-3.2 Z" fill="#f5e3a0" stroke="none"/><circle cx="86" cy="12" r="2" fill="#e8c766" stroke="none"/><circle cx="124" cy="12" r="2" fill="#e8c766" stroke="none"/></svg>
       <p class="intro">Học qua app — Làm video bằng AI</p>
+      <div class="social-row">
+        <a href="https://www.facebook.com/profile.php?id=61594823879439" aria-label="Facebook Phương AI"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2.1-.1-2.1 0-3.6 1.3-3.6 3.7V11H8.3v3h2.4v7h2.8z"/></svg></a>
+        <a href="https://www.pinterest.com/roseglowhairbeauty/" aria-label="Pinterest Rose Glow"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3a9 9 0 0 0-3.3 17.4c-.1-.8-.2-2 .1-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.9 0-2.5-1.8-4.3-4.4-4.3a4.6 4.6 0 0 0-4.8 4.6c0 .9.4 1.9.8 2.4.1.1.1.2.1.3l-.3 1.2c0 .2-.2.3-.4.2-1.2-.6-2-2.3-2-3.8 0-3.1 2.2-5.9 6.5-5.9 3.4 0 6 2.4 6 5.7 0 3.4-2.1 6.1-5.1 6.1-1 0-1.9-.5-2.3-1.1l-.6 2.4c-.2.9-.8 2-1.2 2.6A9 9 0 1 0 12 3z"/></svg></a>
+        <a href="https://zalo.me/0904733378" aria-label="Zalo Thu Phương"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+      </div>
     </div>
   </div>
   <div class="avatar-ring"><div class="avatar"><img src="avatar-rose.jpg?v=2" alt="Rose KOL — Thu Phương AI"></div></div>
@@ -315,7 +329,7 @@
   </a>
 
   <a class="btn" href="https://phuonghoi300410-ctrl.github.io/blog-thu-phuong-ai/">
-    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></span>
+    <span class="ic thumb-ic"><img src="thumbs/blog.jpg" alt="Blog Thu Phương AI"></span>
     <span class="tx"><span class="t">Đọc blog Thu Phương AI</span><span class="s">Bài viết về app học, khóa học, dùng AI</span></span>
     <span class="chev">›</span>
   </a>
@@ -393,13 +407,13 @@
   </a>
 
   <a class="btn" href="https://ebook-hoc-ai-an-toan.thuphuongai.com/">
-    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+    <span class="ic thumb-ic"><img src="thumbs/ebook.jpg" alt="Ebook AI an toàn"></span>
     <span class="tx"><span class="t">Ebook: Cha mẹ dạy con dùng AI an toàn</span><span class="s">Giúp cha mẹ đồng hành cùng con dùng AI đúng cách</span></span>
     <span class="chev">›</span>
   </a>
 
   <a class="btn" href="https://troly.thuphuongai.com/">
-    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M12 8V4"/><circle cx="12" cy="3" r="1"/><circle cx="9" cy="14" r="1" fill="currentColor"/><circle cx="15" cy="14" r="1" fill="currentColor"/></svg></span>
+    <span class="ic thumb-ic"><img src="thumbs/tro-ly.jpg" alt="Khóa đội trợ lý AI"></span>
     <span class="tx"><span class="t">Khóa học: Một mình điều hành cả đội AI</span><span class="s">Xây trợ lý AI cá nhân làm việc thay mình, 16 bài thực hành</span></span>
     <span class="chev">›</span>
   </a>
@@ -407,7 +421,7 @@
 <div class="group-title">Công cụ AI làm video</div>
 
   <a class="btn" href="https://akool.com/?via=863773" target="_blank" rel="sponsored nofollow noopener">
-    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg></span>
+    <span class="ic thumb-ic"><img src="thumbs/akool.jpg" alt="AKOOL"></span>
     <span class="tx"><span class="t">AKOOL — người thật AI nói chuyện</span><span class="s">Tạo video bán hàng, dịch video giữ khẩu hình, không cần quay</span></span>
     <span class="chev">›</span>
   </a>
@@ -417,7 +431,7 @@
   <div class="group-title">Cho người làm kinh doanh, làm AI</div>
 
   <a class="btn" href="https://he-sinh-thai-ai-cua-phuong.vercel.app/">
-    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg></span>
+    <span class="ic thumb-ic"><img src="thumbs/san-skill.jpg" alt="Sàn skill AI"></span>
     <span class="tx"><span class="t">Hệ sinh thái AI của Phương</span><span class="s">33 skill AI: ảnh, video, bán hàng</span></span>
     <span class="chev">›</span>
   </a>
@@ -441,7 +455,7 @@
   </a>
 
   <a class="btn" href="https://tienichvanphong.thuphuongai.com/">
-    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></span>
+    <span class="ic thumb-ic"><img src="thumbs/tien-ich.jpg" alt="Tiện Ích Văn Phòng"></span>
     <span class="tx"><span class="t">Tiện Ích Văn Phòng</span><span class="s">25 công cụ văn phòng chạy ngay trên trình duyệt</span></span>
     <span class="chev">›</span>
   </a>
