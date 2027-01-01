@@ -243,6 +243,47 @@
   html[data-theme="hong"] .avatar-ring { background:conic-gradient(from 210deg,#d4769c,#ffffff,#f7c5d8,#ffe3ee,#ffffff,#d4769c);
     box-shadow:0 20px 44px rgba(0,0,0,.55), 0 0 0 6px rgba(52,18,40,.72), 0 0 70px rgba(242,167,195,.6); }
   html[data-theme="hong"] .scroll-hint, html[data-theme="hong"] .ai-note { color:#d9a3bc; }
+
+  /* ===== Giao diện 5: Hồng kem Rose Glow (học theo Pinterest Rose) ===== */
+  html[data-theme="hong-kem"] .bg-layer { filter: hue-rotate(88deg) saturate(.75) brightness(1.32);
+    background-image: linear-gradient(180deg, rgba(255,243,247,.84), rgba(255,238,244,.88) 55%, rgba(253,231,238,.93)), url("bg-castle.jpg"); }
+  html[data-theme="hong-kem"] body { background: linear-gradient(180deg,#fff6f8 0%,#fdeef3 42%,#fbe4ec 100%); color:#5a2438; }
+  html[data-theme="hong-kem"] body::before { opacity:.35; }
+  html[data-theme="hong-kem"] .sparkles i { background: radial-gradient(circle,#ffffff 0%,rgba(242,167,195,.9) 38%,transparent 72%); }
+  html[data-theme="hong-kem"] .cover { border-color:rgba(226,150,178,.55);
+    background: radial-gradient(ellipse 85% 90% at 16% 0%, rgba(255,214,228,.75), transparent 55%),
+      radial-gradient(ellipse 75% 85% at 94% 100%, rgba(255,232,214,.65), transparent 55%),
+      linear-gradient(155deg, rgba(255,255,255,.92), rgba(255,243,247,.88) 58%, rgba(255,236,242,.92));
+    box-shadow: 0 26px 56px rgba(198,110,145,.28), inset 0 1px 0 rgba(255,255,255,.95); }
+  html[data-theme="hong-kem"] .cover h1 { background:linear-gradient(100deg,#b04a72,#e58bab 30%,#f2b8cc 50%,#d4769c 75%,#a03d63);
+    background-size:220% auto; -webkit-background-clip:text; background-clip:text;
+    filter: drop-shadow(0 2px 10px rgba(212,118,156,.35)); }
+  html[data-theme="hong-kem"] .cover .intro { color:#8a4a63; }
+  html[data-theme="hong-kem"] .cover .corner { opacity:.75; }
+  html[data-theme="hong-kem"] .btn, html[data-theme="hong-kem"] .card {
+    background:linear-gradient(140deg, rgba(255,255,255,.94), rgba(255,240,245,.90));
+    border-color:rgba(226,150,178,.5); color:#5a2438;
+    box-shadow: 0 14px 30px rgba(198,110,145,.20), inset 0 1px 0 rgba(255,255,255,.95); }
+  html[data-theme="hong-kem"] .btn:hover { border-color:rgba(212,118,156,.85);
+    box-shadow: 0 18px 38px rgba(198,110,145,.30), 0 0 24px rgba(242,167,195,.35); }
+  html[data-theme="hong-kem"] .btn .s, html[data-theme="hong-kem"] .card .s { color:#a06a80; }
+  html[data-theme="hong-kem"] .btn .ic, html[data-theme="hong-kem"] .card .ic {
+    background:linear-gradient(145deg,#ffd9e6,#f2a7c3 55%,#e58bab); color:#7c2d4e;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.9), 0 8px 16px rgba(198,110,145,.30); }
+  html[data-theme="hong-kem"] .btn .chev { color:#d4769c; }
+  html[data-theme="hong-kem"] .group-title { color:#b04a72;
+    background:linear-gradient(160deg, rgba(255,255,255,.95), rgba(255,240,245,.92));
+    border-color:rgba(226,150,178,.65);
+    box-shadow: 0 12px 26px rgba(198,110,145,.22), inset 0 1px 0 rgba(255,255,255,.95), inset 0 0 0 3px rgba(242,167,195,.14);
+    text-shadow:none; }
+  html[data-theme="hong-kem"] .group-title::before, html[data-theme="hong-kem"] .group-title::after { color:#e58bab; }
+  html[data-theme="hong-kem"] .avatar-ring { background:conic-gradient(from 210deg,#e58bab,#ffffff,#f7c5d8,#ffe3ee,#ffffff,#e58bab);
+    box-shadow:0 18px 40px rgba(198,110,145,.35), 0 0 0 6px rgba(255,243,247,.85), 0 0 56px rgba(242,167,195,.55); }
+  html[data-theme="hong-kem"] .scroll-hint, html[data-theme="hong-kem"] .ai-note { color:#b98a9c; }
+  html[data-theme="hong-kem"] .theme-switch { background:linear-gradient(160deg, rgba(255,255,255,.95), rgba(255,240,245,.93));
+    border-color:rgba(226,150,178,.65); box-shadow:0 14px 32px rgba(198,110,145,.30); }
+  html[data-theme="hong-kem"] .theme-switch .lbl { color:#b04a72; }
+  .theme-switch .d-kem { background:radial-gradient(circle at 32% 30%, #ffffff, #f7c5d8 55%, #e58bab 130%); }
   @media (prefers-reduced-motion: reduce) { * { animation:none !important; transition:none !important; } }
 </style>
 </head>
@@ -410,6 +451,7 @@
 </div>
 <div class="theme-switch" role="group" aria-label="Đổi giao diện">
   <span class="lbl">Giao diện</span>
+  <button type="button" class="d-kem" data-theme="hong-kem" title="Hồng kem Rose Glow" aria-label="Hồng kem Rose Glow"></button>
   <button type="button" class="d-hong" data-theme="hong" title="Hồng thiên đàng" aria-label="Hồng thiên đàng"></button>
   <button type="button" class="d-vang" data-theme="vang" title="Lâu đài đen vàng" aria-label="Lâu đài đen vàng"></button>
   <button type="button" class="d-tim" data-theme="tim" title="Tím hoàng gia" aria-label="Tím hoàng gia"></button>
@@ -426,7 +468,7 @@
   }
   var q=new URLSearchParams(location.search).get('theme');
   var saved=null; try{saved=localStorage.getItem('bio-theme');}catch(e){}
-  applyTheme(q||saved||'hong');
+  applyTheme(q||saved||'hong-kem');
   document.querySelector('.theme-switch').addEventListener('click',function(e){
     var b=e.target.closest('button'); if(b)applyTheme(b.getAttribute('data-theme'));
   });
